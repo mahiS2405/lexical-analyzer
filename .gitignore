@@ -1,0 +1,11 @@
+# Compiled executables & object files
+lexa
+a.out
+*.exe
+*.o
+*.out
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
